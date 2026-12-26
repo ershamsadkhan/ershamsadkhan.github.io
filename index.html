@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shamsad Khan | Senior Application Developer</title>
+<meta name="description" content="Shamsad Khan is a senior application developer at Russell Investments in Mumbai, building finance and healthcare systems in .NET since 2016.">
+<meta property="og:title" content="Shamsad Khan | Senior Application Developer">
+<meta property="og:description" content="Fintech and healthcare systems in .NET, since 2016.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230b5d4e'/><text x='16' y='22' font-family='Arial' font-weight='700' font-size='15' text-anchor='middle' fill='white'>SK</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f4f7f6; --surface: #ffffff; --ink: #13211e; --soft: #465752; --line: #cfdad6;
+  --accent: #0b5d4e; --on-accent: #ffffff;
+  --era1: #c9dcd6; --era2: #94bfb3; --era3: #4d8e7f; --era4: #0b5d4e;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1715; --surface: #17211e; --ink: #e8efec; --soft: #a5b6b0; --line: #2d3b37;
+    --accent: #7fd0bb; --on-accent: #0c1f1a;
+    --era1: #2b413b; --era2: #3d665b; --era3: #569484; --era4: #7fd0bb;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1.0625rem/1.6 "Instrument Sans", system-ui, sans-serif; }
+h1, h2, h3 { font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 600; margin: 0; text-wrap: balance; }
+p { margin: 0; text-wrap: pretty; }
+ul, ol { margin: 0; padding: 0; }
+a { color: inherit; text-underline-offset: 4px; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+.wrap { width: min(1080px, 100% - 40px); margin-inline: auto; }
+
+header { position: sticky; top: 0; z-index: 2; background: var(--bg); border-bottom: 1px solid var(--line); }
+header .wrap { display: flex; justify-content: space-between; align-items: center; gap: 20px; min-height: 64px; }
+.name { font: 600 1.125rem "Bricolage Grotesque", system-ui, sans-serif; text-decoration: none; white-space: nowrap; }
+nav { display: flex; gap: 24px; }
+nav a { text-decoration: none; color: var(--soft); padding: 8px 0; }
+nav a:hover { color: var(--accent); }
+
+.hero { padding: 88px 0 80px; }
+.hero h1 { font-size: clamp(2.5rem, 6.4vw, 4.75rem); line-height: 1.04; letter-spacing: -.02em; max-width: 16ch; }
+.hero .intro { font-size: 1.25rem; line-height: 1.55; color: var(--soft); max-width: 58ch; margin-top: 28px; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.button { padding: 12px 20px; border-radius: 8px; border: 1px solid var(--accent); color: var(--accent); font-weight: 600; text-decoration: none; }
+.button.primary { background: var(--accent); color: var(--on-accent); }
+.button:hover { text-decoration: underline; }
+
+/* Career bar: widths follow months in each role */
+.career { list-style: none; display: grid; grid-template-columns: 34fr 37fr 24fr 33fr; gap: 4px; margin-top: 72px; }
+.career a { display: block; text-decoration: none; }
+.career a::before { content: ""; display: block; height: 20px; background: var(--era); margin-bottom: 12px; }
+.career li:first-child a::before { border-radius: 6px 0 0 6px; }
+.career li:last-child a::before { background: linear-gradient(90deg, var(--era) 60%, transparent); }
+.career a:hover strong { text-decoration: underline; }
+.career strong { display: block; line-height: 1.3; }
+.career span { color: var(--soft); font-size: .9375rem; }
+
+section { padding: 80px 0; border-top: 1px solid var(--line); }
+h2 { font-size: clamp(1.875rem, 3.6vw, 2.75rem); line-height: 1.12; letter-spacing: -.02em; }
+.split { display: grid; grid-template-columns: 1fr 2fr; gap: 56px; }
+.prose { display: grid; gap: 20px; max-width: 64ch; font-size: 1.125rem; }
+
+.role { display: grid; grid-template-columns: 1fr 2fr; gap: 56px; padding: 44px 0; border-top: 1px solid var(--line); }
+.role:first-of-type { margin-top: 48px; }
+.role h3 { font-size: 1.5rem; line-height: 1.2; }
+.role .when { color: var(--accent); font-weight: 600; margin-bottom: 8px; }
+.role .title { color: var(--soft); margin-top: 6px; }
+.role .lead { font-size: 1.125rem; max-width: 62ch; }
+.role ul { margin-top: 18px; padding-left: 20px; display: grid; gap: 10px; max-width: 62ch; }
+.role li::marker { color: var(--accent); }
+.stack { color: var(--soft); font-size: .9375rem; margin-top: 20px; }
+
+.builds { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 40px; }
+.build { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 28px; text-decoration: none; display: block; }
+.build:hover { border-color: var(--accent); }
+.build:first-child { grid-column: 1 / -1; padding: 40px; }
+.build p { max-width: 62ch; }
+.build:first-child h3 { font-size: 2rem; }
+.build h3 { font-size: 1.375rem; }
+.build p { margin-top: 10px; }
+
+dl { margin: 0; display: grid; }
+dl div { display: grid; grid-template-columns: 170px 1fr; gap: 20px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+dl div:first-child { padding-top: 0; }
+dt { font-weight: 600; }
+dd { margin: 0; color: var(--soft); }
+
+.contact h2 { font-size: clamp(2.125rem, 5vw, 3.5rem); max-width: 18ch; }
+.contact p { color: var(--soft); font-size: 1.125rem; margin-top: 16px; max-width: 56ch; }
+
+@media (max-width: 760px) {
+  .hero { padding: 56px 0; }
+  section { padding: 56px 0; }
+  .split, .role { grid-template-columns: 1fr; gap: 20px; }
+  .role { padding: 32px 0; }
+  .role:first-of-type { margin-top: 28px; }
+  .builds { grid-template-columns: 1fr; }
+  .build:first-child { grid-column: auto; padding: 28px; }
+  nav { gap: 16px; font-size: .9375rem; }
+  .career { grid-template-columns: 1fr; gap: 16px; margin-top: 48px; }
+  .career a { display: grid; grid-template-columns: 20px 1fr; column-gap: 14px; }
+  .career a::before { grid-row: span 2; height: 100%; margin: 0; border-radius: 4px !important; }
+  .career li:last-child a::before { background: var(--era); }
+  dl div { grid-template-columns: 1fr; gap: 2px; }
+}
+@media (max-width: 480px) { nav { gap: 14px; } nav a:first-child { display: none; } header .wrap { gap: 12px; } .name { font-size: 1rem; } nav { font-size: .875rem; } }
+@media (max-width: 370px) { nav a:nth-child(3) { display: none; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="name" href="#top">Shamsad Khan</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero wrap">
+    <h1>I build the systems behind loans, portfolios and patient records.</h1>
+    <p class="intro">I'm Shamsad, a senior application developer at Russell Investments in Mumbai. Since 2016 I've worked on .NET products for banks, wealth managers, employers and national health registries.</p>
+    <div class="actions">
+      <a class="button primary" href="#experience">See my experience</a>
+      <a class="button" href="https://www.linkedin.com/in/shamsad-khan/">Connect on LinkedIn</a>
+    </div>
+    <ol class="career" aria-label="Career at a glance">
+      <li style="--era: var(--era1)"><a href="#miles"><strong>Miles Software</strong><span>Wealth management, 2016 to 2019</span></a></li>
+      <li style="--era: var(--era2)"><a href="#nec"><strong>NEC India</strong><span>Healthcare, 2019 to 2022</span></a></li>
+      <li style="--era: var(--era3)"><a href="#bc"><strong>Blenheim Chalcot</strong><span>Employee lending, 2022 to 2024</span></a></li>
+      <li style="--era: var(--era4)"><a href="#russell"><strong>Russell Investments</strong><span>Investment management, 2024 to now</span></a></li>
+    </ol>
+  </div>
+
+  <section id="about">
+    <div class="wrap split">
+      <h2>About me</h2>
+      <div class="prose">
+        <p>I studied computer engineering in Mumbai and started my career in 2016, building portals that relationship managers and banking clients used to manage wealth.</p>
+        <p>From there I moved into healthcare, working on newborn screening in India and on registries in the UK. Then I returned to finance, first on microservices that help employees get loans and salary advances, and now at Russell Investments.</p>
+        <p>C# and .NET run through all of it. Around them I've worked across the stack, from SQL Server and MySQL to Angular and Vue, and on both Azure and AWS. In my own time I'm building with LLMs, including a workflow engine with AI agents.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+
+      <article class="role" id="russell">
+        <div>
+          <p class="when">April 2024 to now</p>
+          <h3>Russell Investments</h3>
+          <p class="title">Senior Application Developer 1</p>
+        </div>
+        <div>
+          <p class="lead">I build software for a global investment firm, working with engineers and stakeholders from requirements through to delivery.</p>
+          <ul>
+            <li>Work with stakeholders to understand what they need.</li>
+            <li>Design the architecture and implement the features.</li>
+            <li>Deliver with an agile team.</li>
+          </ul>
+          <p class="stack">C#, .NET microservices, AWS, Azure DevOps</p>
+        </div>
+      </article>
+
+      <article class="role" id="bc">
+        <div>
+          <p class="when">July 2022 to 2024</p>
+          <h3>Blenheim Chalcot</h3>
+          <p class="title">Senior Software Engineer</p>
+        </div>
+        <div>
+          <p class="lead">Blenheim Chalcot is a digital venture builder. I worked on Salary Finance, which offers employees loans and advances linked to their salary.</p>
+          <ul>
+            <li>Built on a microservice architecture running on AWS.</li>
+            <li>Found shortcomings in existing features and delivered the fixes.</li>
+            <li>Supported the product in production.</li>
+          </ul>
+          <p class="stack">.NET Core, AWS, MySQL, Vue.js</p>
+        </div>
+      </article>
+
+      <article class="role" id="nec">
+        <div>
+          <p class="when">June 2019 to June 2022</p>
+          <h3>NEC Software Solutions India</h3>
+          <p class="title">Senior Software Engineer</p>
+        </div>
+        <div>
+          <p class="lead">I worked on healthcare systems for India and the UK, from newborn screening to national registries.</p>
+          <ul>
+            <li>Smart Screening India: the web application for screening newborn babies, and its mobile app with push notifications.</li>
+            <li>National Joint Registry (UK): the data entry system and the portal.</li>
+            <li>National Neuromodulation Registry (UK): .NET Core microservices.</li>
+            <li>Single sign-on, so users could switch between applications.</li>
+          </ul>
+          <p class="stack">ASP.NET MVC 5, .NET Core, Entity Framework, SQL Server, TypeScript, Cordova, Firebase</p>
+        </div>
+      </article>
+
+      <article class="role" id="miles">
+        <div>
+          <p class="when">August 2016 to May 2019</p>
+          <h3>Miles Software Solutions (Ebix Cash)</h3>
+          <p class="title">Software Engineer</p>
+        </div>
+        <div>
+          <p class="lead">Miles builds technology for wealth and asset management firms. I worked on its MoneyWare portals and mobile CRM.</p>
+          <ul>
+            <li>Built features for the relationship manager portal and the client portal for banking.</li>
+            <li>Worked on a mobile CRM that gave wealth teams a full view of each client.</li>
+            <li>Implemented a middleware framework for third-party API integrations.</li>
+            <li>Won the Miles Spot Award in 2018 for delivering critical requirements for SBI on time, and was nominated three times for the Miles Star Award.</li>
+          </ul>
+          <p class="stack">ASP.NET MVC 5, Web API, Entity Framework, SQL Server, AngularJS</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>What I build on my own</h2>
+      <div class="builds">
+        <a class="build" href="https://github.com/ershamsadkhan/AgenticWorkflow">
+          <h3>FlowForge</h3>
+          <p>A workflow automation engine with a visual editor. You connect nodes for HTTP calls, SQL, Slack, email, branching and loops, and add AI agents that have their own tools and memory.</p>
+          <p class="stack">C#, ASP.NET Core, EF Core, SignalR, Angular</p>
+        </a>
+        <a class="build" href="https://github.com/ershamsadkhan/WhatsAppChatBot">
+          <h3>WhatsApp chatbot</h3>
+          <p>An insurance assistant that answers from a document and captures leads.</p>
+          <p class="stack">Python, Flask, Twilio, Gemini</p>
+        </a>
+        <a class="build" href="https://github.com/ershamsadkhan/ECommerceBackend">
+          <h3>E-commerce API</h3>
+          <p>Products, carts and orders behind JWT authentication.</p>
+          <p class="stack">.NET 8, EF Core, SQLite</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap split">
+      <h2>Skills and education</h2>
+      <dl>
+        <div><dt>Backend</dt><dd>C#, .NET Core, ASP.NET MVC, Web API, Entity Framework, microservices</dd></div>
+        <div><dt>Frontend</dt><dd>Angular, Vue.js, TypeScript, JavaScript, jQuery</dd></div>
+        <div><dt>Data and cloud</dt><dd>SQL Server, MySQL, Azure, Azure DevOps, AWS, Docker</dd></div>
+        <div><dt>Certifications</dt><dd>Microsoft Certified: Azure Fundamentals (AZ-900), 2021<br>Developing Microsoft Azure and Web Services (Udemy), 2021</dd></div>
+        <div><dt>Education</dt><dd>B.E. in Computer Engineering, St. Francis Institute of Technology, Mumbai, 2016. Member of the Robocon and e-Yantra robotics teams.</dd></div>
+        <div><dt>Languages</dt><dd>English and Hindi</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Let's talk about what you're building.</h2>
+      <p>LinkedIn is the best place to reach me. My code is on GitHub.</p>
+      <div class="actions">
+        <a class="button primary" href="https://www.linkedin.com/in/shamsad-khan/">Message me on LinkedIn</a>
+        <a class="button" href="https://github.com/ershamsadkhan">GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>
